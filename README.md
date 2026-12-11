@@ -21,7 +21,35 @@ Aplikasi desktop berbasis Python (`pywebview`) untuk mengotomatisasi pemrosesan 
 
 ## Cara Menjalankan (Lokal)
 
-1. **Clone repository dan masuk ke folder project:**
-   ```bash
-   git clone <URL_REPO_KAMU>
-   cd <NAMA_FOLDER_REPO>
+### 1. Ambil Repository dan Masuk ke Folder Project
+```bash
+git clone https://github.com/Sucipto666/SPX-Express-Share-AT-Automation-AI-Operations-Assistant.git
+cd SPX-Express-Share-AT-Automation-AI-Operations-Assistant
+```
+
+### 2. Buat Virtual Environment dan Install Dependensi
+```bash
+python -m venv .venv
+# Aktifkan di Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+# Atau aktifkan di macOS/Linux:
+# source .venv/bin/activate
+
+pip install -r requirements.txt
+```
+
+### 3. Siapkan File Konfigurasi Lokal
+Salin file contoh mapping kurir agar data lokal kamu terpisah dari repository (karena `master_courier.json` diabaikan oleh `.gitignore`):
+```bash
+# Windows (PowerShell):
+Copy-Item master_courier.example.json master_courier.json
+# macOS/Linux:
+# cp master_courier.example.json master_courier.json
+```
+Sesuaikan isi `master_courier.json` serta pengaturan webhook / endpoint LLM sesuai kebutuhan lokal kamu.
+
+### 4. Jalankan Aplikasi
+```bash
+python app.py
+```
+Untuk pengujian awal yang aman tanpa mengirim data ke tujuan asli, gunakan file contoh `docs/sample_assignment_task.csv` dan aktifkan mode **Dry Run** di antarmuka aplikasi.
