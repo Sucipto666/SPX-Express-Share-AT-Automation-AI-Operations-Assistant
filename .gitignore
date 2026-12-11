@@ -1,0 +1,29 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+master_courier.json
+secrets.json
+
+# Runtime state & operational data
+daily_stats.json
+*.csv
+!docs/sample_assignment_task.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

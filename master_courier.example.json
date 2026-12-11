@@ -1,0 +1,14 @@
+{
+  "WEBHOOK_URL": "https://example.invalid/webhook/placeholder",
+  "LLM_BASE_URL": "https://integrate.api.nvidia.com/v1",
+  "LLM_MODEL": "nvidia/nemotron-3-ultra-550b-a55b",
+  "LLM_API_KEY": "",
+  "RIDER": {
+    "RIDER ALPHA": "<mention-tag entity_id=\"100001\"/>",
+    "RIDER BRAVO": "<mention-tag entity_id=\"100002\"/>"
+  },
+  "DRIVER": {
+    "DRIVER ONE": "<mention-tag entity_id=\"200001\"/>",
+    "DRIVER TWO": "<mention-tag entity_id=\"200002\"/>"
+  }
+}
