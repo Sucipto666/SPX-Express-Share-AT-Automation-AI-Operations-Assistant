@@ -19,6 +19,11 @@ Aplikasi desktop berbasis Python (`pywebview`) untuk mengotomatisasi pemrosesan 
 3. **Deterministic Context + LLM Layer:** Menghasilkan ringkasan angka yang sudah divalidasi Python sebelum memanggil endpoint `/chat/completions`.
 4. **Desktop UI (`pywebview`):** Antarmuka kontrol, grafik distribusi per trip/status, equalizer beban, log terminal, dan tab tanya-jawab AI.
 
+## Tangkapan Layar Antarmuka
+
+![Tampilan Utama & Distribusi Rider](assets/UI-rider-overview.jpeg)
+![Distribusi Driver & Driver Equalizer](assets/UI-driver-equalizer.jpeg)
+
 ## Cara Menjalankan (Lokal)
 
 ### 1. Ambil Repository dan Masuk ke Folder Project
